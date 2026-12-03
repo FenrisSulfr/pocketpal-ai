@@ -85,10 +85,17 @@
       "rejected": [
         "explicit-file-list"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "local-builds-only-actions-disabled",
+      "rejected": [
+        "github-actions"
+      ]
     }
   ],
   "status": {
-    "ci": "not_run",
+    "ci": "success_run_4_v1.25.1",
     "device_test": "pending_run_3_feedback"
   },
   "green_criteria": [

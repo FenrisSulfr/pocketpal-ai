@@ -14,7 +14,8 @@ PocketPal (React Native, llama.rn) nutzt auf dem Pixel 9 Pro XL (Tensor G4, Mali
 | Aktiver Branch | `vulkan-mali-v1.25.1` |
 | Rollback | Branch `vulkan-mali` (PocketPal 1.22.1, llama.rn rc.9, Lauf #3 grün) |
 | Upstream-Branch Deutsch | `i18n-de` (nur Übersetzung, auf altem `main`, noch nicht als PR eingereicht) |
-| Letzter Build | Lauf `47095742833` auf 1.25.1, bei Erstellung dieser Datei noch laufend |
+| Letzter Build | Lauf `47095742833` (#4) auf 1.25.1: grün, APK `pocketpal-vulkan-true-f16off-true-4` |
+| Build-Weg | ab 2026-12-03 nur noch lokal; Actions-Workflow im Fork deaktiviert |
 | Gerätetest | **offen**: ob die GPU erkannt wird, ist unbelegt |
 
 ## Was der Fork ändert
