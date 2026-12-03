@@ -24,6 +24,8 @@ jobs:
       ORG_GRADLE_PROJECT_vkDisableF16: ${{ github.event_name == 'push' || inputs.vk_disable_f16 }}
       BUILD_VULKAN: ${{ github.event_name == 'push' || inputs.vulkan }}
       RNLLAMA_SKIP_POSTINSTALL: '1'
+      # Same as upstream's GitHub APK: Plus features (local API server) unlocked
+      PLUS_STORE_GATE: 'false'
     steps:
       - uses: actions/checkout@v4
 

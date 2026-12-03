@@ -37,6 +37,12 @@ Maschinenlesbare Fassung: `decisions.json`.
 - Lokal geprüft: beide Patches auf rc.11 anwendbar, Shader-Generator baut (156 Shader-Quellen), TypeScript, Locale-/Geräteauswahl-Tests (133/133), Font-Check, ESLint.
 - Offen aus Lauf #3: Gerätetest mit Diagnosezeile `Backends` steht noch aus.
 
+## Lokaler API-Server (2026-12-03)
+
+- Ab 1.25 im Code enthalten (`src/services/localApiServer/`, Doku `docs/local-api-server.md`), als Plus-Funktion markiert.
+- Die Sperre greift nur bei `PLUS_STORE_GATE=true` (Babel-Flag). Upstream baut seine GitHub-APK selbst mit `PLUS_STORE_GATE=false`, die Store-Builds mit `true`. Unser Build setzt das Flag nicht, ist also schon freigeschaltet; der Workflow setzt es jetzt ausdrücklich auf `false`.
+- Kein Code-Eingriff nötig, keine Umgehung einer Kaufprüfung.
+
 ## Offene Risiken
 
 - Der Keystore ist öffentlich im Repo. Für ein Dauer-Setup braucht es einen eigenen Keystore als Actions-Secret.
