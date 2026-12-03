@@ -28,6 +28,15 @@ Maschinenlesbare Fassung: `decisions.json`.
 - 2026-11-06 Lauf #2 (`1e4a476`): Build erfolgreich in 47 min, APK enthält `librnllama_v8_2_dotprod_i8mm_vulkan.so` (39 MB). Gerätetest offen.
 - 2026-11-06 Gerätetest Lauf #2: „CPU only – No hardware accelerators detected“. Vermutete Ursache: Mali meldet sich als `igpu`, App prüfte nur `gpu`. Fix plus Diagnosezeile, Deutsch zugeschaltet (Branch `i18n-de`, für Upstream getrennt).
 
+## Update auf PocketPal 1.25.1 (2026-12-03)
+
+- Neuer Branch `vulkan-mali-v1.25.1` auf `upstream/main` (`f83a909`, llama.rn `0.13.0-rc.11`); alter Branch `vulkan-mali` bleibt als Rollback-Anker.
+- Konflikte: `versionCode`/`versionName` (Upstream übernommen), `GGML_HEXAGON_HOSTBUF` neben `GGML_VK_DISABLE_F16` behalten, Upstream-Workflows erneut entfernt.
+- Vulkan-Patch neu erzeugt: rc.11 bringt `ggml-vulkan-comm.cpp` mit. Quellen kommen jetzt per Glob `ggml-vulkan*.cpp`, damit neue Dateien künftig nicht den Link brechen.
+- Deutsch: 60 neue Texte (lokaler API-Server, Markdown-Menü, Systemstimmen) übersetzt, ein von Upstream entfernter Schlüssel gelöscht.
+- Lokal geprüft: beide Patches auf rc.11 anwendbar, Shader-Generator baut (156 Shader-Quellen), TypeScript, Locale-/Geräteauswahl-Tests (133/133), Font-Check, ESLint.
+- Offen aus Lauf #3: Gerätetest mit Diagnosezeile `Backends` steht noch aus.
+
 ## Offene Risiken
 
 - Der Keystore ist öffentlich im Repo. Für ein Dauer-Setup braucht es einen eigenen Keystore als Actions-Secret.

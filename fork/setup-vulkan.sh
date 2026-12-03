@@ -3,7 +3,7 @@
 # Shaders are compiled here, before Gradle, so the Android build needs no host tool.
 set -euo pipefail
 
-LLAMA_RN_TAG=v0.13.0-rc.9
+LLAMA_RN_TAG=v0.13.0-rc.11
 VULKAN_HEADERS_TAG=v1.4.339
 SPIRV_HEADERS_TAG=vulkan-sdk-1.4.363.0
 NDK_VERSION=27.3.13750724

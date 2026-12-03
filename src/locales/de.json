@@ -248,7 +248,37 @@
       "failed": "Löschen nicht möglich, bitte erneut versuchen"
     },
     "localApiServer": {
-      "title": "Lokaler API-Server"
+      "title": "Lokaler API-Server",
+      "enable": "Geladenes Modell bereitstellen",
+      "enableDescription": "Andere Apps können das geladene Modell über eine OpenAI-kompatible API nutzen. Anfragen werden zusammen mit Ihren Chats der Reihe nach bearbeitet.",
+      "starting": "Wird gestartet…",
+      "url": "Server-URL",
+      "copyUrl": "URL kopieren",
+      "servedModel": "Stellt {{model}} bereit",
+      "noModel": "Kein Modell geladen. Anfragen schlagen fehl, bis Sie eines laden.",
+      "port": "Port",
+      "portInvalid": "Verwenden Sie einen Port von 1024 bis 65535",
+      "lan": "Andere Geräte im Netzwerk zulassen",
+      "lanWarning": "Der Server ist in jedem Netzwerk erreichbar, in dem dieses Telefon ist: WLAN, mobile Daten, Hotspot und VPN. Legen Sie einen API-Schlüssel fest, um den Zugriff zu beschränken.",
+      "notOnWifi": "Nicht im WLAN, daher wird keine Netzwerk-URL angezeigt.",
+      "apiKey": "API-Schlüssel",
+      "apiKeySet": "Anfragen müssen diesen Schlüssel senden",
+      "apiKeyNotSet": "Kein Schlüssel: Jede App, die den Server erreicht, kann ihn nutzen, außer Webseiten im Browser.",
+      "setApiKey": "Schlüssel festlegen",
+      "clearApiKey": "Schlüssel entfernen",
+      "apiKeyPlaceholder": "API-Schlüssel eingeben",
+      "stopToEdit": "Schalten Sie den Server aus, um diese Einstellungen zu ändern.",
+      "lockedHint": "Plus-Funktion. Öffnet Details.",
+      "teaserTitle": "Der lokale API-Server ist eine Plus-Funktion",
+      "teaserBody": "Andere Apps können das auf diesem Telefon geladene Modell nutzen.",
+      "teaserGetPlus": "Plus holen",
+      "teaserNotNow": "Nicht jetzt",
+      "errors": {
+        "portInUse": "Port {{port}} wird bereits verwendet. Schalten Sie den Server aus und wählen Sie einen anderen Port.",
+        "listenFailed": "Der Server konnte nicht starten. Schalten Sie ihn aus und wieder ein oder wählen Sie einen anderen Port.",
+        "stoppedListening": "Der Server wurde unerwartet beendet. Schalten Sie ihn aus und wieder ein.",
+        "keyUnavailable": "Der API-Schlüssel konnte nicht gelesen werden. Entsperren Sie Ihr Telefon und schalten Sie den Server aus und wieder ein."
+      }
     }
   },
   "memory": {
@@ -642,6 +672,30 @@
     },
     "thinkingBubble": {
       "reasoning": "Reasoning"
+    },
+    "messageMenuButton": {
+      "accessibilityLabel": "Weitere Aktionen",
+      "openMenuAction": "Nachrichtenmenü öffnen"
+    },
+    "markdownView": {
+      "selectionMenu": {
+        "copy": "Kopieren",
+        "copyAsMarkdown": "Als Markdown kopieren",
+        "copyImageUrl": "Bild-URL kopieren",
+        "copyImageUrls": "{{count}} Bild-URLs kopieren"
+      },
+      "accessibility": {
+        "bulletPoint": "Aufzählungspunkt",
+        "nestedBulletPoint": "Verschachtelter Aufzählungspunkt",
+        "orderedItem": "Listenelement {{n}}",
+        "nestedOrderedItem": "Verschachteltes Listenelement {{n}}",
+        "quote": "Zitat",
+        "nestedQuote": "Verschachteltes Zitat",
+        "tableRow": "Zeile {{n}}: {{content}}",
+        "rotorHeadings": "Überschriften",
+        "rotorLinks": "Links",
+        "rotorImages": "Bilder"
+      }
     },
     "chatEmptyPlaceholder": {
       "noModelsTitle": "Keine Modelle verfügbar",
@@ -1186,6 +1240,7 @@
       "recommendedModel": "Empfohlenes Modell",
       "sampleExchange": "Beispielunterhaltung",
       "signInLine": "Bereits gekauft? Anmelden",
+      "storeOnly": "Verfügbar in der Version aus Google Play / App Store",
       "licenseNotice": "Sie erwerben eine Lizenz zur Nutzung dieses Pals.",
       "termsOfSale": "Verkaufsbedingungen",
       "appleMediaTerms": "Apple Media Services-Bedingungen",
@@ -1508,6 +1563,9 @@
     "notSet": "Nicht festgelegt",
     "previewButton": "Vorhören",
     "stopPreviewButton": "Vorschau stoppen",
+    "speakingNotificationTitle": "PocketPal spricht",
+    "speakingNotificationStop": "Stopp",
+    "speakingNotificationChannel": "Sprachausgabe",
     "voicesTitle": "Stimmen",
     "voicesEmptyHint": "Tippen Sie auf eine Stimme, um sie zu installieren und zu verwenden. Oder wählen Sie eine Systemstimme – diese sind immer verfügbar.",
     "supertonicStepsLabel": "Qualität (Diffusionsschritte)",
@@ -1580,6 +1638,17 @@
     "engineRetryCta": "Erneut versuchen",
     "voicesEmptyState": "Keine Stimmen gefunden.",
     "kokoroDeviceNote": "Einige Stimmen funktionieren möglicherweise nicht auf allen Geräten.",
+    "systemNeedsInternet": "Benötigt Internet",
+    "systemVoiceNumber": "Stimme {{number}}",
+    "systemQualityEnhanced": "Erweitert",
+    "systemOnDeviceSection": "Auf diesem Telefon",
+    "systemLanguagesLabel": "Sprachen",
+    "systemGetMoreVoices": "Weitere Stimmen holen",
+    "systemNoVoicesForLanguage": "Noch keine Stimmen für {{language}} auf diesem Telefon.",
+    "systemIosSettingsHint": "Stimmen hinzufügen unter Einstellungen > Bedienungshilfen > Gesprochene Inhalte > Stimmen.",
+    "systemIosReadAndSpeakHint": "Stimmen hinzufügen unter Einstellungen > Bedienungshilfen > Vorlesen & Sprechen > Stimmen.",
+    "systemLanguageSheetTitle": "Sprache der Stimme",
+    "systemLanguageSearchPlaceholder": "Sprachen suchen",
     "insufficientStorage": "Nicht genug Speicherplatz – geben Sie {{requiredMb}} MB frei, um diese Engine zu installieren ({{freeMb}} MB verfügbar).",
     "engineChipPhonon": "Phonon",
     "enginePhononTagline": "Schnell startend und speicher sparend. Nur auf Englisch.",
@@ -1813,7 +1882,7 @@
     "installedLabel": "Installiert",
     "voiceRowTitle": "Stimme",
     "voiceRowReady": "{{voice}} · bereit",
-    "voiceRowMissing": "Wählen Sie eine natürliche Stimme. Die Systemstimme funktioniert im Sprachmodus nicht.",
+    "voiceRowChoose": "Wählen Sie eine Stimme für gesprochene Antworten.",
     "voiceRowFileMissing": "{{voice}} ist noch nicht heruntergeladen. „Weiter“ lädt sie herunter.",
     "voiceRowFileFailed": "{{voice}} konnte nicht heruntergeladen werden. Stellen Sie eine Internetverbindung her und versuchen Sie es erneut.",
     "chooseVoiceCta": "Stimme wählen",

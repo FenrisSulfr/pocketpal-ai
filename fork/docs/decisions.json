@@ -1,23 +1,100 @@
 {
   "project": "pocketpal-vulkan-fork",
-  "target": {"device": "Pixel 9 Pro XL", "gpu": "Mali-G715", "os": "GrapheneOS"},
+  "target": {
+    "device": "Pixel 9 Pro XL",
+    "gpu": "Mali-G715",
+    "os": "GrapheneOS"
+  },
   "pins": {
-    "pocketpal_base": "b5e46f9bd984abe67bc04fbf22d882d932d8d43f",
-    "llama_rn": "v0.13.0-rc.9",
+    "pocketpal_base": "f83a909",
+    "llama_rn": "v0.13.0-rc.11",
     "vulkan_headers": "v1.4.339",
     "spirv_headers": "vulkan-sdk-1.4.363.0",
-    "ndk": "27.3.13750724"
+    "ndk": "27.3.13750724",
+    "pocketpal_version": "1.25.1"
   },
   "decisions": [
-    {"date": "2026-11-06", "id": "fork-over-measurement", "rejected": ["termux-remeasure"]},
-    {"date": "2026-11-06", "id": "github-actions-build", "rejected": ["own-pc", "frankfurt-host", "cloud-session"]},
-    {"date": "2026-11-06", "id": "separate-vulkan-variant", "rejected": ["vulkan-in-existing-variants"]},
-    {"date": "2026-11-06", "id": "pregenerate-shaders", "rejected": ["externalproject-host-build"]},
-    {"date": "2026-11-06", "id": "feature-tests-with-O", "rejected": ["remove-tests-hardcoded"]},
-    {"date": "2026-11-06", "id": "f16-build-switch-default-on", "rejected": ["in-app-toggle-now"]},
-    {"date": "2026-11-06", "id": "own-package-id-debug-keystore", "rejected": ["per-run-keystore"]},
-    {"date": "2026-11-06", "id": "link-api29-libvulkan-stub", "rejected": ["raise-minsdk-29"]}
+    {
+      "date": "2026-11-06",
+      "id": "fork-over-measurement",
+      "rejected": [
+        "termux-remeasure"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "github-actions-build",
+      "rejected": [
+        "own-pc",
+        "frankfurt-host",
+        "cloud-session"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "separate-vulkan-variant",
+      "rejected": [
+        "vulkan-in-existing-variants"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "pregenerate-shaders",
+      "rejected": [
+        "externalproject-host-build"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "feature-tests-with-O",
+      "rejected": [
+        "remove-tests-hardcoded"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "f16-build-switch-default-on",
+      "rejected": [
+        "in-app-toggle-now"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "own-package-id-debug-keystore",
+      "rejected": [
+        "per-run-keystore"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "id": "link-api29-libvulkan-stub",
+      "rejected": [
+        "raise-minsdk-29"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "rebase-to-1.25.1-new-branch",
+      "rejected": [
+        "force-push-vulkan-mali"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "id": "glob-vulkan-sources",
+      "rejected": [
+        "explicit-file-list"
+      ]
+    }
   ],
-  "status": {"ci": "success_run_2", "device_test": "not_run"},
-  "green_criteria": ["active_gpu_shown", "gguf_answers_correctly", "output_matches_cpu", "speed_near_termux"]
+  "status": {
+    "ci": "not_run",
+    "device_test": "pending_run_3_feedback"
+  },
+  "green_criteria": [
+    "active_gpu_shown",
+    "gguf_answers_correctly",
+    "output_matches_cpu",
+    "speed_near_termux"
+  ]
 }

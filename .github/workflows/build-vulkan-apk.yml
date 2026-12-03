@@ -2,7 +2,7 @@ name: Build Vulkan APK
 
 on:
   push:
-    branches: [vulkan-mali]
+    branches: [vulkan-mali, vulkan-mali-*]
   workflow_dispatch:
     inputs:
       vulkan:
